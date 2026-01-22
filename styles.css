@@ -1,0 +1,27 @@
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: 1s; /* 背景色が変わる時ふわっとさせる */
+  margin: 0;
+}
+
+#clock {
+  font-size: 80px; /* 文字を大きく */
+  font-family: 'Courier New', Courier, monospace; /* デジタルっぽいフォント */
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px; /* ボタンの間に隙間を作る */
+}
+
+/* ダークモード用のスタイル */
+body.dark-theme {
+  background-color: #222;
+  color: white;
+}
